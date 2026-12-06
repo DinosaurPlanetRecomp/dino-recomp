@@ -10,6 +10,7 @@
 - Fixed some minor font rendering artifacts that occurred at certain resolutions/aspect ratios.
 - Fixed foodbag inventory cheat menu.
 - Fixed some jank with the mod configuration menus.
+- Fixed UI scaling artifacts that occur at resolutions above 1080p.
 - Updated to the latest version of N64RecompRuntime.
     - Control stick inputs now use N64-Style Octagon Input Scaling.
 - Updated to the latest version of RT64.
